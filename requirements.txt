@@ -1,0 +1,11 @@
+streamlit
+groq
+faiss-cpu
+sentence-transformers
+numpy
+python-dotenv
+pypdf
+scikit-learn
+ragas
+datasets
+torch

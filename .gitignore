@@ -1,0 +1,58 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual Environment
+venv/
+.env/
+.env
+.env.*
+
+# Streamlit
+.streamlit/
+*.streamlit
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# =========================
+# Model & Vector Indexes
+# =========================
+faiss_index/
+indexes/
+uploads/
+*.faiss
+*.pkl
+
+# HuggingFace cache (optional)
+.cache/
+huggingface/
+
+# =========================
+# Evaluation Reports
+# =========================
+evaluation_report.json
+evaluation_report.csv
+
+# =========================
+# Large model files
+# =========================
+*.safetensors
+*.bin
+
+# =========================
+# Data
+# =========================
+data/squad/*.json
